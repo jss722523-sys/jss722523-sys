@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Jane 👋
 
-<!--
-**jss722523-sys/jss722523-sys** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI agent enthusiast exploring open-source tools and building small automations for everyday work.
 
-Here are some ideas to get you started:
+## 🔭 Interests
+- AI agents & workflows — AgentScope, QwenPaw
+- Developer tools — Codex and other AI coding assistants
+- Automation for everyday work
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 Currently learning
+- AgentScope and QwenPaw: deploying a 24/7 personal AI assistant
+- Skills / MCP integrations
+- Open-source project development
+
+## 📫 Contact
+- Email: jss722523@gmail.com
